@@ -9,7 +9,7 @@ from scipy.optimize import brentq
 
 L = 1280.0        # Main span: horizontal distance between towers (m)
 f = 143.5         # Cable sag: tower height above the lowest point of the cable (m)
-q = 48700.0       # Cable's own weight per metre of cable (N/m)
+q = 39661    # Cable's own weight per metre of cable (N/m)
 
 # =========================
 # DECK LOAD CONDITIONS
