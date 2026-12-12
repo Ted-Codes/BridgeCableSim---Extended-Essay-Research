@@ -19,10 +19,10 @@ q = 39661    # Cable's own weight per metre of cable (N/m)
 # NOT already include the weight of the cable itself.
 
 loads = {
-    "Empty": 696820,
-    "Normal Traffic": 696933,
-    "Rush Hour": 701342,
-    "Bridgewalk": 808976
+    "Empty": 348410,
+    "Normal Traffic": 348896,
+    "Rush Hour": 350354,
+    "Bridgewalk": 404488
 }
 
 # Deck loads for the "RMSE vs deck load" graph (w = 0 is a pure catenary)
@@ -214,7 +214,7 @@ ax2.set_title("RMSE: shape-only comparisons")
 
 for ax in (ax1, ax2):
     ax.axvspan(min(case_w), max(case_w), color="gray", alpha=0.3,
-               label="Your four load conditions")
+               label="The four load conditions")
     ax.set_xlabel("Deck load w (kN per horizontal metre)")
     ax.set_ylabel("RMSE (m)")
     ax.grid(True, alpha=0.3)
